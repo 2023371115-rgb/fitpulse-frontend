@@ -1,10 +1,12 @@
 {
-  "name": "FitPulse Smart TV Dashboard",
-  "short_name": "FitPulse TV",
-  "theme_color": "#08110d",
+  "name": "FitPulse",
+  "short_name": "FitPulse",
+  "description": "Monitoreo de actividad física: metas, sesiones, métricas, dispositivos y modo Smart TV.",
+  "lang": "es-MX",
+  "theme_color": "#0f172a",
   "background_color": "#08110d",
-  "display": "fullscreen",
-  "orientation": "landscape",
+  "display": "standalone",
+  "orientation": "any",
   "scope": "/",
   "start_url": "/",
   "icons": [
@@ -12,13 +14,19 @@
       "src": "assets/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
       "src": "assets/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
