@@ -70,6 +70,10 @@
   </nav>
 </header>
 
+<div class="offline-banner" *ngIf="offline" role="status">
+  Sin conexión: se muestran los últimos datos guardados. Los cambios necesitan internet.
+</div>
+
 <div class="theme-overlay" *ngIf="showThemePicker" (click)="closeThemePicker()">
   <div class="theme-panel" (click)="$event.stopPropagation()">
     <div class="theme-panel-head">
