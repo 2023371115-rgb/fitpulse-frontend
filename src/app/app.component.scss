@@ -711,3 +711,15 @@
   .menu-mobile-only { display: inline-flex; }
   .header-actions { left: 14px; right: 14px; width: auto; }
 }
+
+.offline-banner {
+  margin: 12px auto 0;
+  max-width: 1180px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #fff4e5;
+  border: 1px solid #f0b35b;
+  color: #7a4a00;
+  font-weight: 600;
+  text-align: center;
+}

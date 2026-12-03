@@ -16,6 +16,16 @@
       }
     },
     {
+      "name": "icons",
+      "installMode": "prefetch",
+      "resources": {
+        "files": [
+          "/assets/sport-icons/**",
+          "/assets/icons/**"
+        ]
+      }
+    },
+    {
       "name": "assets",
       "installMode": "lazy",
       "updateMode": "prefetch",
@@ -51,6 +61,23 @@
         "maxSize": 80,
         "maxAge": "30m",
         "timeout": "2s",
+        "strategy": "freshness"
+      }
+    },
+    {
+      "name": "api-ultimos-datos",
+      "urls": [
+        "/api/goals",
+        "/api/goals/**",
+        "/api/sessions",
+        "/api/profile",
+        "/api/devices",
+        "/api/devices/**"
+      ],
+      "cacheConfig": {
+        "maxSize": 100,
+        "maxAge": "7d",
+        "timeout": "4s",
         "strategy": "freshness"
       }
     }

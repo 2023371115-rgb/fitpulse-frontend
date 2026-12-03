@@ -599,6 +599,19 @@ export class AppComponent implements OnDestroy {
     this.menuOpen = !this.menuOpen;
   }
 
+  /** Sin internet la app sigue abriendo con los últimos datos que guardó el service worker. */
+  offline = typeof navigator !== 'undefined' && !navigator.onLine;
+
+  @HostListener('window:offline')
+  onOffline() {
+    this.offline = true;
+  }
+
+  @HostListener('window:online')
+  onOnline() {
+    this.offline = false;
+  }
+
   /** El menú de hamburguesa se cierra al hacer clic fuera de él. */
   @HostListener('document:click', ['$event'])
   onDocumentClick(event: MouseEvent) {
